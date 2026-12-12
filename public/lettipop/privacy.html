@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Lettipop</title>
+<style>
+:root{--sky:#EEF3FF;--grape:#7B5CFA;--pink:#E84A8A;--mint:#20B39A;--sun:#FFC94A;--ink:#2A2550;--soft:#5d5885}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.65 Nunito,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:42rem;margin:0 auto;padding:2.5rem 1.4rem 4rem}
+.mark{display:flex;align-items:center;gap:.6rem;margin-bottom:2rem;text-decoration:none;color:var(--ink)}
+.mark span{display:inline-grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:.55rem;background:var(--grape);color:#fff;font-weight:900;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.mark span+span{background:var(--pink)}
+.mark b{font-size:1.45rem;font-weight:900;letter-spacing:-.01em;margin-left:.2rem}
+h1{font-size:clamp(1.9rem,6vw,2.5rem);line-height:1.15;margin:0 0 .4rem;font-weight:900}
+.stamp{color:var(--soft);margin:0 0 2rem;font-size:.95rem}
+.lede{font-size:1.12rem;background:#fff;border-radius:1rem;padding:1.1rem 1.3rem;box-shadow:0 4px 0 rgba(123,92,250,.15)}
+h2{font-size:1.2rem;margin:2.4rem 0 .6rem;font-weight:900}
+p{margin:0 0 1rem} ul{margin:0 0 1rem;padding-left:1.2rem} li{margin-bottom:.4rem}
+a{color:var(--grape);text-underline-offset:2px} strong{font-weight:800}
+nav{margin-top:3rem;padding-top:1.2rem;border-top:2px dashed #cfd6f5;color:var(--soft);font-size:.95rem}
+nav a{margin-right:1rem}
+</style>
+</head>
+<body><div class="wrap">
+<a class="mark" href="support"><span>L</span><span>p</span><b>Lettipop</b></a>
+<h1>Privacy Policy</h1>
+<p class="stamp">Last updated 13 December 2026</p>
+<p class="lede">Lettipop is a picture and letter-wheel game for learning words in other languages. It needs no account,
+never asks for your name, e-mail or phone number, and has no chat or free-text input. Your progress stays on your device.
+This page explains the little that leaves your device, who receives it and why.</p>
+
+<h2>1. Who is responsible</h2>
+<p>Lettipop is published by Beydanur Dönmez, an individual developer based in Türkiye, who is the controller of the
+personal data described here. Questions about this policy or your data: <a href="mailto:hi@codion.tech">hi@codion.tech</a>.</p>
+
+<h2>2. What stays on your device</h2>
+<ul>
+<li>Your languages, levels, stars, scores, album, practice list, coins and streak.</li>
+<li>Your settings (app language, sound effects, voice, vibration).</li>
+<li>Your answer to "Join the leaderboard" (section 3), your daily reminder setting and time (section 8), and when the
+store's review dialog was last offered.</li>
+<li>A random leaderboard key, only if you joined (section 3).</li>
+</ul>
+<p>These are not uploaded except as described below. Deleting the app deletes them. Settings › "Delete my progress"
+removes the progress of a language.</p>
+
+<h2 id="join">3. Leaderboard (only if you join)</h2>
+<p>The game asks one question, <strong>"Join the leaderboard"</strong>, which covers the leaderboard and the usage
+statistics in section 5. It is never asked at the first launch or during a level; it appears at most twice, after you
+finish a level, when you open the Leaderboard tab or from the second launch. The two answers, "Join" and "Don't join",
+look the same, and a "Details" page explains what is sent, to whom and why. <strong>Until you choose "Join", nothing is
+sent to the leaderboard or to PostHog.</strong> If you don't join, the whole game still works.</p>
+<p>If you join, the game sends your score to an anonymous leaderboard on our own server in Germany (European Union),
+after each finished level. The server stores:</p>
+<ul>
+<li>a random key created on your device (the server keeps only a hash of it);</li>
+<li>a generated name such as "Player#1234567890";</li>
+<li>your score for each language you learn.</li>
+</ul>
+<p>Your name and scores are visible to other players. No device id, advertising id, location or IP address is stored.
+To protect the server from abuse, it counts requests per connection for a few minutes in memory, using a salted hash of
+the IP address that is never written to disk.</p>
+<p><strong>Leaving:</strong> Settings › "Leaderboard and statistics" can be turned off at any time. Turning it off
+deletes your name and every score from the server at once (if you are offline, the deletion is sent at the next launch)
+and stops the usage statistics. Turning it on again starts a new anonymous player. Otherwise your entry is kept while the
+leaderboard exists.</p>
+
+<h2>4. "Something's wrong" reports</h2>
+<p>If you tap the report button in a level, the game sends the word, the type of problem (picked from a fixed list),
+the languages, world, level and app version to our server, so we can fix the word or picture. Reports contain no free
+text and nothing that identifies you. They are deleted once the problem is handled.</p>
+
+<h2>5. Usage statistics (only if you join)</h2>
+<p>Only after you choose "Join" (section 3), we use PostHog (servers in the European Union) to count anonymous game events such as "level started", "level
+finished" (stars, score, time), "ad shown" and "purchase". No person profile is created, events are never linked to a
+name or account, the device name is removed, no advertising id is used, and PostHog is set to discard IP addresses. There
+is no session recording. Event data is kept for up to 12 months. Turning off "Leaderboard and statistics" in Settings
+stops sending events and resets the anonymous id.</p>
+
+<h2>6. Advertising</h2>
+<p>The free version shows ads between some levels and optional reward videos. Ads are served by Google AdMob, which
+may fill a request through Unity Ads or Liftoff Monetize. Because children may play Lettipop, <strong>every ad request
+is marked as child-directed and under the age of consent, asks for non-personalised ads only, and is limited to content
+rated for general audiences</strong>. Lettipop never shows the App Tracking Transparency prompt and never uses your
+advertising id for tracking or targeting.</p>
+<p>To deliver an ad, count it and prevent fraud, these providers receive technical information such as the device
+model, operating system, language and an IP address. Their policies:
+<a href="https://policies.google.com/technologies/ads">Google</a>,
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>,
+<a href="https://liftoff.io/privacy-policy/">Liftoff</a>.
+Buying "Remove ads", Premium or the Lifetime Pass turns off ads between levels.</p>
+
+<h2>7. Purchases</h2>
+<p>Payments are handled by the App Store or Google Play; we never see your card details. RevenueCat helps us check and
+restore purchases. It receives an anonymous app id created by the game and the store's purchase receipt, not your name
+or e-mail. <a href="https://www.revenuecat.com/privacy/">RevenueCat privacy policy</a>.</p>
+
+<h2>8. Spoken words, reminders and reviews</h2>
+<p>Words are read aloud by your device's own text-to-speech voices. Nothing you hear is sent anywhere. The game never
+uses the microphone.</p>
+<p><strong>Daily reminder:</strong> if you turn it on (it is off until you do), the game schedules a reminder on your
+device at the time you pick, only on days you haven't played yet. These are local notifications: no push service, no
+notification token and nothing is sent to us. You can change the time or turn it off in Settings, or block notifications
+in your device settings.</p>
+<p><strong>Reviews and links:</strong> after a few levels the game may open the App Store's or Google Play's own rating
+dialog, at most three times; what you write there goes to Apple or Google under their policies, not to us. "Send
+feedback" opens your e-mail app with the app version and device model in the subject. The "Follow us" buttons open our
+social media pages in your browser or their apps; the game does not measure these taps.</p>
+
+<h2>9. Children</h2>
+<p>Lettipop is made for players of all ages, including children. It does not knowingly collect personal information from
+children: there is no account, no sign-in, no free-text input, no chat, and ads are child-directed for everyone. If you
+believe a child's data reached us, write to us and we will delete it.</p>
+
+<h2>10. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR or Türkiye's KVKK), you can ask to access, correct or delete
+your data, or object to its use, and you can withdraw your consent at any time as easily as you gave it. Because the
+data we hold is anonymous, the fastest way is the "Leaderboard and statistics" switch and "Delete my progress" in
+Settings; for anything else, write to <a href="mailto:hi@codion.tech">hi@codion.tech</a>. You may also complain to your
+local data protection authority.</p>
+
+<h2>11. Changes</h2>
+<p>If this policy changes, the new version is published on this page with a new date.</p>
+<nav><a href="support">Support</a><a href="privacy">Privacy Policy</a><a href="terms">Terms of Use</a></nav>
+</div></body></html>

@@ -289,4 +289,39 @@ export const games: Game[] = [
       },
     },
   },
+  {
+    slug: "lettipop",
+    name: "Lettipop",
+    subtitle: "Learn words with pictures",
+    tagline: "See a picture, spell the word on a letter wheel, hear it spoken.",
+    description: [
+      "Lettipop is a cute word game for learning vocabulary in another language. Every level shows a picture: swipe the letters on the wheel to spell its word, and hear it read aloud.",
+      "880 everyday words across 26 worlds and 212 levels, in 10 languages to learn and 14 app languages. Words you miss come back in Practice, and a short daily review keeps them fresh.",
+      "Made for all ages, children included: no account, no chat, no typing, and child-safe ads in the free version. iPhone, iPad and Android.",
+    ],
+    features: [
+      { title: "Picture, wheel, word", body: "A picture with no text on it, a wheel of letters and the word in the language you learn." },
+      { title: "Hear every word", body: "Every word is spoken by your device's own voice, on every tap of the picture." },
+      { title: "10 languages to learn", body: "English, Spanish, French, German, Italian and more, with the app in 14 languages." },
+      { title: "880 words, 26 worlds", body: "Food, animals, home, travel, feelings and more, from first words to everyday life." },
+      { title: "Practice and daily review", body: "Missed words wait in Practice; learned words come back in a short daily review." },
+      { title: "Safe for kids", body: "No account, no chat and no typing. Ads are always child-directed and never personalised." },
+    ],
+    icon: "/games/lettipop/icon-512.webp",
+    iconLarge: "/games/lettipop/icon.png",
+    screenshots: [],
+    theme: { accent: "#7b5cfa", accentOnLight: "#5a3ed6", secondary: "#e84a8a" },
+    // Release day: "https://apps.apple.com/app/id6846004069" and
+    // "https://play.google.com/store/apps/details?id=com.beyda.lettipop".
+    appStoreUrl: null,
+    playStoreUrl: null,
+    platforms: "For iPhone, iPad and Android",
+    supportEmail: "hi@codion.tech",
+    // Static pages copied from the Lettipop repo (scripts/publish-legal-web.sh); never edit them here.
+    legal: {
+      privacy: "https://beydadonmezz.github.io/lettipop/privacy",
+      terms: "https://beydadonmezz.github.io/lettipop/terms",
+      support: "https://beydadonmezz.github.io/lettipop/support",
+    },
+  },
 ];
