@@ -85,6 +85,16 @@ name or account, the device name is removed, no advertising id is used, and Post
 is no session recording. Event data is kept for up to 12 months. Turning off "Leaderboard and statistics" in Settings
 stops sending events and resets the anonymous id.</p>
 
+<h3 id="attribution">Ad measurement with AppsFlyer (only if you join, 13+ only)</h3>
+<p>To see which of our own ads bring new players, we use AppsFlyer. It runs only when <strong>all</strong> of these are
+true: you chose "Join"; the App Store or Google Play tells the game that you are 13 or older (if your age is unknown,
+it never runs); and your device region is outside the European Union, the UK and Switzerland. Then AppsFlyer receives:
+that the app was installed and, if you came from an ad, which one; app opens; finished levels (no level details); and
+purchases (the product only). On iPhone it uses the app's own identifier for this device (IDFV); on Android, Google
+Play's install referrer. It never receives your advertising id (IDFA or Android advertising id), Android ID, name,
+e-mail or location. Turning off "Leaderboard and statistics" stops it. See
+<a href="https://www.appsflyer.com/legal/services-privacy-policy/">AppsFlyer's privacy policy</a>.</p>
+
 <h2>6. Advertising</h2>
 <p>The free version shows ads between some levels and optional reward videos. Ads are served by Google AdMob, which
 may fill a request through Unity Ads or Liftoff Monetize. Because children may play Lettipop, <strong>every ad request
