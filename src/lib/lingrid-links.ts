@@ -35,9 +35,11 @@ export function playUrl(source: Source | null): string {
 }
 
 /**
- * Inline script for /lingrid/ ONLY. Runs while the HTML is parsed (before hydration).
+ * Inline script for /lingrid/ ONLY. Runs before hydration.
  * - Redirects iPhone/iPad/iPod (and iPadOS with a desktop UA) to the App Store and Android to Google Play.
  *   The path check makes it a no-op anywhere except /lingrid and /lingrid/.
+ *   Only after the page is complete: a redirect during parsing stops the page there, and an in-app browser (Instagram)
+ *   that hands the store link to another app, or blocks it, was left with a header and an empty page.
  * - Rewrites the static store buttons with the source from ?s= once the DOM is ready.
  * No cookies, storage, network requests or third-party code.
  */
@@ -52,10 +54,14 @@ var and="https://play.google.com/store/apps/details?id=${PLAY_PACKAGE}"+(s?"&ref
 var ua=navigator.userAgent||"";
 var isIos=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
 var isAnd=!isIos&&/Android/.test(ua);
-if(isIos){location.replace(ios);return}
-if(isAnd){location.replace(and);return}
-if(s)document.addEventListener("DOMContentLoaded",function(){
+var to=isIos?ios:isAnd?and:"";
+if(!s&&!to)return;
+document.addEventListener("DOMContentLoaded",function(){
 var a=document.querySelectorAll("a[data-store]");
-for(var i=0;i<a.length;i++)a[i].setAttribute("href",a[i].getAttribute("data-store")==="ios"?ios:and);
+if(s)for(var i=0;i<a.length;i++)a[i].setAttribute("href",a[i].getAttribute("data-store")==="ios"?ios:and);
+if(!to)return;
+var gone=0;function go(){if(!gone){gone=1;location.replace(to)}}
+setTimeout(go,1200);
+if(document.readyState==="complete")setTimeout(go,50);else addEventListener("load",function(){setTimeout(go,50)});
 });
 })();`;
