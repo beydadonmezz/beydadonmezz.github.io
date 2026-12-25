@@ -365,4 +365,45 @@ export const games: Game[] = [
       },
     },
   },
+  {
+    slug: "sandbots",
+    name: "Sandbots: Buried Temple",
+    subtitle: "Dig up a buried city",
+    tagline: "Dig the desert by hand, build a team of little robots and bring a buried city back to light.",
+    // The page itself is static HTML (staticSite below): this text only feeds cards and metadata.
+    description: [
+      "Start with your bare hand, then a spoon, a ladle and ever bigger shovels. Carry the desert sand to Raza's caravanserai, sell it, and build a team of cheerful little robots and big vehicles that dig with you.",
+      "Street by street the city of Zerah comes back into the light. Lay belts wherever you like, drive across the dunes by jeep, fill the museum, and dig together with up to three friends.",
+      "A paid game that plays offline, in 18 languages.",
+    ],
+    features: [
+      { title: "Dig by hand", body: "Eight tools, from your bare hand to a sand gun. The sand gives way where you dig, and stays dug." },
+      { title: "Build your team", body: "Little robots, trucks and a giant excavator that keep working while you are away." },
+      { title: "Play with friends", body: "Up to four explorers in one city, joined with a room code. No chat, only friendly gestures." },
+      { title: "Uncover the story", body: "Houses, temples and an old hourglass wait under the sand." },
+    ],
+    icon: "/games/sandbots/icon-512.webp",
+    iconLarge: "/games/sandbots/icon.png",
+    screenshots: [],
+    theme: { accent: "#f6b73c", accentOnLight: "#8a5210", secondary: "#2bb5a8" },
+    appStoreUrl: null,
+    playStoreUrl: null,
+    platforms: "For iPhone, iPad and Android",
+    supportEmail: "sandbots.sandbox@outlook.com",
+    // Static pages written by the Sandbots repo (tools/web/build_pages.py); never edit them here.
+    staticSite: [
+      "", "privacy", "terms", "support", "delete-data",
+      "tr", "tr/privacy", "tr/terms", "tr/support", "tr/delete-data",
+    ],
+    legal: {
+      privacy: "/sandbots/privacy/",
+      terms: "/sandbots/terms/",
+      support: "/sandbots/support/",
+      tr: {
+        privacy: "/sandbots/tr/privacy/",
+        terms: "/sandbots/tr/terms/",
+        support: "/sandbots/tr/support/",
+      },
+    },
+  },
 ];

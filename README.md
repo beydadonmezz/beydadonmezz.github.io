@@ -149,3 +149,9 @@ entry in `src/data/games.ts` sets `staticSite`, so `app/[game]` generates no pag
 `/depotfive/` works like Fishburg's pages: static HTML in `public/depotfive/`, single source the `site/` folder of the
 Depot Five repo (copy command in its `README.md`), `staticSite` in `src/data/games.ts`. The `depotfive-site` repo must stay
 published: its pages redirect here and its `live/` files are what the shipped game downloads.
+
+## Sandbots pages (static, written by the Sandbots repo)
+
+`/sandbots/` works like Fishburg's pages: static HTML in `public/sandbots/`, `staticSite` in `src/data/games.ts`. Single
+source: `tools/web/build_pages.py` (text) and `tools/web/make_pictures.sh` (pictures, icons) in the Sandbots repo. Its
+stylesheet is built on Fishburg's: run the script again after changing `public/fishburg/assets/site.css`.

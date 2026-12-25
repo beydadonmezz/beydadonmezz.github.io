@@ -622,3 +622,27 @@ details > :last-child {
     color: #000;
   }
 }
+
+/* Sandbots: desert sky behind the hero */
+.hero {
+  background: linear-gradient(180deg, #2f7fc0 0%, #6db4dd 60%, #f3dcae 100%);
+  color: #ffffff;
+}
+.hero h1,
+.hero .lead {
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgb(10 40 70 / 0.55);
+}
+.hero .lead { opacity: 1; }
+.hero .tagline {
+  margin: 0 0 0.8rem;
+  font-size: 1.2rem;
+  font-weight: 650;
+  color: #ffe7a8;
+  text-shadow: 0 1px 3px rgb(10 40 70 / 0.6);
+}
+.hero .badge { background: rgb(255 250 236 / 0.92); color: #5a3508; }
+.shots .wide { grid-column: 1 / -1; }
+@media (prefers-color-scheme: dark) {
+  .hero { background: linear-gradient(180deg, #173f66 0%, #2b678f 60%, #8a6b3c 100%); }
+}
