@@ -324,4 +324,45 @@ export const games: Game[] = [
       support: "https://beydadonmezz.github.io/lettipop/support",
     },
   },
+  {
+    slug: "depotfive",
+    name: "Depot Five",
+    subtitle: "Peel a mountain before spring",
+    tagline: "A million potatoes, one winter. Peel by hand, build the machines, feed the town.",
+    // The page itself is static HTML (staticSite below): this text only feeds cards and metadata.
+    description: [
+      "Winter came early and the only road to town is under the snow. In the yard of the cooperative's depot lies the whole town's winter store: a million potatoes, carrots and onions. The old storekeeper is gone, and the depot is yours now.",
+      "Peel every piece by hand, build the machines that keep working through the night, keep the stove lit and the kitten fed, and read the letters that arrive on your desk. What you send, what you hide and what you burn decides how the winter ends.",
+      "A paid game that plays offline, in 19 languages.",
+    ],
+    features: [
+      { title: "Peel by hand", body: "The blade takes the skin off strip by strip. Potatoes, carrots and onions each peel differently." },
+      { title: "Build the machines", body: "From a drum with a crank to the brush line that melts the heap." },
+      { title: "Keep it running", body: "Power cuts and breakdowns: take the flashlight, find the fuse box and put it right." },
+      { title: "Letters and choices", body: "The director, your daughter and a hungry neighbour write to you. Three endings." },
+    ],
+    icon: "/games/depotfive/icon-512.webp",
+    iconLarge: "/games/depotfive/icon.png",
+    screenshots: [],
+    theme: { accent: "#f0a848", accentOnLight: "#9a4a0c", secondary: "#9aa6b2" },
+    // Release day: "https://apps.apple.com/app/id6847673710" and
+    // "https://play.google.com/store/apps/details?id=com.beyda.depotfive".
+    appStoreUrl: null,
+    playStoreUrl: null,
+    platforms: "For iPhone, iPad and Android",
+    supportEmail: "depotfive.sandbox@outlook.com",
+    // Static pages copied from the Depot Five repo's site/ folder (its site/README.md); never edit them here.
+    // The old address /depotfive-site/ (its own repo) redirects to these pages and must stay published.
+    staticSite: ["", "privacy", "terms", "support", "tr", "tr/privacy", "tr/terms", "tr/support"],
+    legal: {
+      privacy: "/depotfive/privacy/",
+      terms: "/depotfive/terms/",
+      support: "/depotfive/support/",
+      tr: {
+        privacy: "/depotfive/tr/privacy/",
+        terms: "/depotfive/tr/terms/",
+        support: "/depotfive/tr/support/",
+      },
+    },
+  },
 ];

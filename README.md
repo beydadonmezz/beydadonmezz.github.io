@@ -143,3 +143,9 @@ plain static HTML in `public/fishburg/`. Their single source is the `site/` fold
 tests them against the app; copy them with the commands in that folder's `README.md` and never edit them here. The
 entry in `src/data/games.ts` sets `staticSite`, so `app/[game]` generates no page for Fishburg, links to it are plain
 `<a>` (`GameLink`), the sitemap lists every page, and `npm run build` fails if one of them is missing from `out/`.
+
+## Depot Five pages (static, copied from the Depot Five repo)
+
+`/depotfive/` works like Fishburg's pages: static HTML in `public/depotfive/`, single source the `site/` folder of the
+Depot Five repo (copy command in its `README.md`), `staticSite` in `src/data/games.ts`. The `depotfive-site` repo must stay
+published: its pages redirect here and its `live/` files are what the shipped game downloads.
