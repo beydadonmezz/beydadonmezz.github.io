@@ -406,4 +406,45 @@ export const games: Game[] = [
       },
     },
   },
+  {
+    slug: "lastpixel",
+    name: "Last Pixel: Lantern Quest",
+    subtitle: "Pixel RPG platformer adventure",
+    tagline: "The Great Lantern has gone out. Run, jump and fight through five worlds to bring the light back.",
+    // The page itself is static HTML (staticSite below): this text only feeds cards and metadata.
+    description: [
+      "One night the Shadow King blew out the Great Lantern, and its light broke into a million pixels. Only one still glows: Lux. Run, jump and fight your way through five worlds with Finn, the lamplighter's apprentice, and bring the light back.",
+      "500 stages, 19 heroes with their own skills, bosses to free from the shadow and pets that follow you around.",
+      "Free to play in 19 languages, with ads and optional in-app purchases. No account needed.",
+    ],
+    features: [
+      { title: "500 stages in five worlds", body: "Forest, river, lava, desert and ice, with caves, temples, libraries and secret rooms off the path." },
+      { title: "19 heroes, seven fighting styles", body: "Swords, bows, spells, spears, fists, heavy blades and ninja stars, each hero with three skills and an ultimate." },
+      { title: "Bosses worth preparing for", body: "They get angrier as they weaken. Level up, find a better weapon and try again." },
+      { title: "20 pets", body: "They run, fly or hop along behind you and bring extra coins or charge your ultimate." },
+    ],
+    icon: "/games/lastpixel/icon-512.webp",
+    iconLarge: "/games/lastpixel/icon.png",
+    screenshots: [],
+    theme: { accent: "#f5c65a", accentOnLight: "#7a4a00", secondary: "#5a3f9e" },
+    // Release day: "https://apps.apple.com/app/id6851779777" and
+    // "https://play.google.com/store/apps/details?id=com.beyda.lastpixel".
+    appStoreUrl: null,
+    playStoreUrl: null,
+    platforms: "For iPhone, iPad and Android",
+    supportEmail: "lastpixel-support@googlegroups.com",
+    // Static pages built by the Last Pixel repo (tools/site/build.py); never edit them here.
+    // The old address /lastpixel-site/ (its own repo) redirects to these pages and must stay published.
+    staticSite: ["", "privacy", "terms", "support", "tr", "tr/privacy", "tr/terms", "tr/support"],
+    legal: {
+      privacy: "/lastpixel/privacy/",
+      terms: "/lastpixel/terms/",
+      support: "/lastpixel/support/",
+      tr: {
+        privacy: "/lastpixel/tr/privacy/",
+        terms: "/lastpixel/tr/terms/",
+        support: "/lastpixel/tr/support/",
+      },
+    },
+  },
 ];

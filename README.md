@@ -155,3 +155,9 @@ published: its pages redirect here and its `live/` files are what the shipped ga
 `/sandbots/` works like Fishburg's pages: static HTML in `public/sandbots/`, `staticSite` in `src/data/games.ts`. Single
 source: `tools/web/build_pages.py` (text) and `tools/web/make_pictures.sh` (pictures, icons) in the Sandbots repo. Its
 stylesheet is built on Fishburg's: run the script again after changing `public/fishburg/assets/site.css`.
+
+## Last Pixel pages (static, copied from the Last Pixel repo)
+
+`/lastpixel/` works like Fishburg's pages: static HTML in `public/lastpixel/`, built by `tools/site/build.py` of the Last
+Pixel repo (its docs/WEBSITE.md has the steps), `staticSite` in `src/data/games.ts`. The `lastpixel-site` repo must stay
+published: its pages redirect here and its `live/` files are what the shipped game downloads.
