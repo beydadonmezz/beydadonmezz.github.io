@@ -207,8 +207,8 @@ export const games: Game[] = [
     tagline: "Three puzzles in one app: Place, Connect and Divide.",
     description: [
       "Snugdoku brings three logic puzzles together in one app. Place: put one piece in every row, column and colour region; pieces never touch, not even diagonally. Connect: draw one path from 1 through every number in order and fill every square. Divide: split the board into rectangles, one number in each, and the number is its area.",
-      "Every day brings three daily puzzles, the same for everyone, with one shared streak and leaderboards for your times on Game Center and Google Play Games. Every puzzle has exactly one solution, and a hint places the next correct step on the board.",
-      "Hundreds of levels in each mode, light and dark mode, iPhone, iPad and Android, 11 languages, no account needed. It plays offline.",
+      "Every day brings three daily puzzles, the same for everyone, with one shared streak. Every daily gives points for speed and few undos: compare yours on the daily, weekly and all-time leaderboards. Every puzzle has exactly one solution, and a hint places the next correct step on the board.",
+      "Hundreds of levels in each mode, four colour themes in light and dark mode, iPhone, iPad and Android, 18 languages, no account needed. It plays offline.",
     ],
     features: [
       { title: "Place", body: "One piece in every row, column and colour region. Pieces never touch, not even diagonally." },
@@ -216,7 +216,7 @@ export const games: Game[] = [
       { title: "Divide", body: "Split the board into rectangles: one number in each, and the number is its area." },
       { title: "Three dailies, one streak", body: "Three new daily puzzles for everyone, a shared streak and leaderboards for your times." },
       { title: "One solution, always", body: "Every puzzle is checked to have exactly one solution; hints place the next correct step." },
-      { title: "Offline, no account", body: "Light and dark mode, iPhone, iPad and Android, 11 languages." },
+      { title: "Offline, no account", body: "Light and dark mode, iPhone, iPad and Android, 18 languages." },
     ],
     icon: "/games/snugdoku/icon-512.webp",
     iconLarge: "/games/snugdoku/icon.png",
@@ -226,10 +226,11 @@ export const games: Game[] = [
       { src: "/games/snugdoku/screens/3-connect.webp", width: 660, height: 1434, alt: "Connect: a path from 1 through every number in order" },
       { src: "/games/snugdoku/screens/4-divide.webp", width: 660, height: 1434, alt: "Divide: the board split into rectangles, one number in each" },
       { src: "/games/snugdoku/screens/5-daily.webp", width: 660, height: 1434, alt: "The result screen after a daily puzzle, with time and streak" },
-      { src: "/games/snugdoku/screens/6-ranks.webp", width: 660, height: 1434, alt: "Daily leaderboards on Game Center" },
+      { src: "/games/snugdoku/screens/6-ranks.webp", width: 660, height: 1434, alt: "The daily leaderboard, with points for each of the three puzzles" },
+      { src: "/games/snugdoku/screens/7-looks.webp", width: 660, height: 1434, alt: "Colour themes for the whole app, in light and dark mode" },
     ],
     theme: { accent: "#fdb449", accentOnLight: "#9a5c00", secondary: "#7fd8c4" },
-    appStoreUrl: null,
+    appStoreUrl: "https://apps.apple.com/app/snugdoku/id6823904798",
     platforms: "For iPhone, iPad and Android",
     supportEmail: "snugdoku.sandbox@outlook.com",
     legal: {
