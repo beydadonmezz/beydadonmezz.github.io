@@ -409,7 +409,7 @@ export const games: Game[] = [
   },
   {
     slug: "lastpixel",
-    name: "Last Pixel: Lantern Quest",
+    name: "Last Pixel",
     subtitle: "Pixel RPG platformer adventure",
     tagline: "The Great Lantern has gone out. Run, jump and fight through five worlds to bring the light back.",
     // The page itself is static HTML (staticSite below): this text only feeds cards and metadata.
