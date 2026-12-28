@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c0c0b">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3f1ea">
 <title>Support · Last Pixel</title>
 <meta name="description" content="Support: Last Pixel">
 <meta property="og:type" content="website">
@@ -18,12 +20,17 @@
 <link rel="alternate" hreflang="tr" href="https://beydadonmezz.github.io/lastpixel/tr/support/">
 <link rel="icon" href="../assets/icon.png">
 <link rel="stylesheet" href="../assets/site.css">
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="36" height="36">Last Pixel</a>
-<nav aria-label="Home"><a href="./" aria-current="page">Support</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../tr/support/" hreflang="tr" lang="tr">Türkçe</a></nav></div></header>
-<main id="main" class="wrap">
+<header class="bar"><div class="gutter">
+<a class="back" href="/#games"><span class="ring" aria-hidden="true">←</span><span class="wide">All games</span><span class="sr small">Back to all games</span></a>
+<a class="brand" href="../"><img src="../assets/icon.png" alt="" width="28" height="28">Last Pixel</a>
+<nav aria-label="Last Pixel"><a class="pill" href="../tr/support/" hreflang="tr" lang="tr" aria-label="Türkçe sürüm">TR</a><a class="wide" href="../privacy/">Privacy</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<article class="gutter text">
 <h1>Support</h1>
 <p class="meta">Last Pixel</p>
 <p>Need help? Most answers are below. If yours is not, write to <a href="mailto:lastpixel-support@googlegroups.com">lastpixel-support@googlegroups.com</a> and tell us your device model and the game version (shown at the bottom of Settings).</p>
@@ -55,9 +62,10 @@
 <p>See <a href="../privacy/#s12">Keeping and deleting data</a> in the Privacy Policy, or write to <a href="mailto:lastpixel-support@googlegroups.com">lastpixel-support@googlegroups.com</a>.</p>
 <h2>Contact</h2>
 <p><a href="mailto:lastpixel-support@googlegroups.com">lastpixel-support@googlegroups.com</a>. We usually answer within a few days.</p>
+</article>
 </main>
-<footer><div class="wrap">
-<nav aria-label="All pages"><a href="../">Home</a><a href="./" aria-current="page">Support</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></nav>
+<footer class="gutter">
+<div class="foot"><div><p class="who">Beydanur Dönmez</p><p><a href="mailto:lastpixel-support@googlegroups.com">lastpixel-support@googlegroups.com</a></p></div>
 <nav class="follow" aria-label="Follow us">
       <p class="follow-label" aria-hidden="true">Follow us</p>
       <ul>
@@ -67,8 +75,8 @@
         <li><a href="https://x.com/codiontech" aria-label="X" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a></li>
       </ul>
     </nav>
-<p><a href="../tr/support/" hreflang="tr" lang="tr">Türkçe</a> · Last updated: <time datetime="2026-12-25">25 December 2026</time></p>
-<p>© 2026 BEYDANUR DONMEZ (Beydanur Dönmez) · <a href="mailto:lastpixel-support@googlegroups.com">lastpixel-support@googlegroups.com</a></p>
-</div></footer>
+<a class="totop" href="#main">Back to top <span aria-hidden="true">↑</span></a></div>
+<div class="fine"><nav class="pages" aria-label="All pages"><a href="../">Home</a><a href="./" aria-current="page">Support</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></nav><p>© 2026 BEYDANUR DONMEZ (Beydanur Dönmez)</p></div>
+</footer>
 </body>
 </html>
