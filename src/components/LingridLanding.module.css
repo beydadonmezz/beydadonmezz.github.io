@@ -1,0 +1,147 @@
+/* LINGRID's page in the look of the app (1.6.0): its purple, its rounded tiles with a darker lower edge, Karo. */
+.hero {
+  background: linear-gradient(165deg, #4b34e2 0%, #5a45f0 45%, #6652f8 100%);
+  color: #fff;
+}
+.title {
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+.heading {
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+}
+.sun {
+  color: #ffd450;
+}
+
+/* Letters drifting behind the hero, as on the app's Home. */
+.drift {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border-radius: 28%;
+  background: rgb(255 255 255 / 0.09);
+  color: rgb(255 255 255 / 0.28);
+  font-weight: 800;
+  user-select: none;
+}
+
+.phone {
+  overflow: hidden;
+  border: 0.55rem solid #17132b;
+  border-radius: 2.6rem;
+  background: #17132b;
+  box-shadow: 0 2.5rem 5rem -1.5rem rgb(16 8 60 / 0.65);
+}
+.phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2.05rem;
+}
+.phoneSmall {
+  border-width: 0.4rem;
+  border-radius: 2rem;
+}
+.phoneSmall img {
+  border-radius: 1.6rem;
+}
+
+.tile {
+  display: grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 25%;
+  font-weight: 700;
+  line-height: 1;
+}
+.clue {
+  position: relative;
+  background: #bdb3ff;
+  box-shadow: inset 0 -0.26rem 0 #9e90f1;
+  color: #241a4a;
+  font-size: 0.86rem;
+}
+.clueOn {
+  background: #4a34e0;
+  box-shadow: inset 0 -0.26rem 0 #3726ab;
+  color: #fff;
+}
+.arrow::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -0.55rem;
+  z-index: 1;
+  border: 0.55rem solid transparent;
+  border-right-width: 0;
+  border-left: 0.75rem solid #5931ba;
+  transform: translateY(-58%);
+}
+.empty {
+  background: #fff;
+  box-shadow: inset 0 -0.26rem 0 #cecbef;
+  color: #2c264c;
+}
+.found {
+  background: #c6f5dc;
+  box-shadow: inset 0 -0.26rem 0 #8addb2;
+  color: #0b6440;
+  font-size: 1.7rem;
+}
+
+.theme {
+  width: 3rem;
+  height: 3rem;
+  box-shadow: inset 0 -0.26rem 0 rgb(0 0 0 / 0.22);
+  font-size: 1.5rem;
+}
+
+.card {
+  border-radius: 1.75rem;
+  color: #2c264c;
+}
+.card p {
+  color: #474169;
+}
+.violet {
+  background: #eae8ff;
+}
+.peach {
+  background: #ffe4cb;
+}
+.sky {
+  background: #e1f1ff;
+}
+.butter {
+  background: #fff3cf;
+}
+.mint {
+  background: #d6f7e7;
+}
+.rose {
+  background: #ffe1dd;
+}
+
+.sway {
+  animation: sway 3.6s ease-in-out infinite;
+  transform-origin: 50% 90%;
+}
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-2.5deg);
+  }
+  50% {
+    transform: rotate(2.5deg) translateY(-0.35rem);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sway {
+    animation: none;
+  }
+}
