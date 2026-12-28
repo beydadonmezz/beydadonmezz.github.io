@@ -156,11 +156,14 @@ entry in `src/data/games.ts` sets `staticSite`, so `app/[game]` generates no pag
 Depot Five repo (copy command in its `README.md`), `staticSite` in `src/data/games.ts`. The `depotfive-site` repo must stay
 published: its pages redirect here and its `live/` files are what the shipped game downloads.
 
-## Sandbots pages (static, written by the Sandbots repo)
+## Sandbots pages (same design, written by the Sandbots repo)
 
-`/sandbots/` works like Fishburg's pages: static HTML in `public/sandbots/`, `staticSite` in `src/data/games.ts`. Single
-source: `tools/web/build_pages.py` (text) and `tools/web/make_pictures.sh` (pictures, icons) in the Sandbots repo. Its
-stylesheet is built on Fishburg's: run the script again after changing `public/fishburg/assets/site.css`.
+`/sandbots/`, its support, privacy, terms and delete-data pages, and the same in Turkish under `/sandbots/tr/`, use the shared
+game page design (header, theme, `LegalPage`, cards) but live in their own folder `src/app/sandbots/`, because the game's
+pictures are wide and its pages are bilingual. Never edit that folder here: `tools/web/build_pages.py` (words) and
+`tools/web/make_pictures.sh` (pictures, icons) in the Sandbots repo write it. `staticSite` in `src/data/games.ts` keeps
+`app/[game]` from generating the page a second time and lists the pages for the sitemap. When the game is live, set
+`appStoreUrl` and `playStoreUrl` there: the buttons follow. `/sandbots/live/` is kept free for the game's own files.
 
 ## Last Pixel pages (static, copied from the Last Pixel repo)
 
