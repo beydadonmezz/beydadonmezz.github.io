@@ -1,0 +1,2 @@
+@font-face { font-family: Depot; src: url(ko.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+:root { --type: Depot, 'AppleMyungjo', 'Batang', 'Noto Serif CJK KR', serif; }

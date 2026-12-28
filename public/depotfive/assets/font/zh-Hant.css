@@ -1,0 +1,2 @@
+@font-face { font-family: Depot; src: url(zh-Hant.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+:root { --type: Depot, 'Songti TC', 'PMingLiU', 'Noto Serif CJK TC', serif; }

@@ -1,0 +1,2 @@
+@font-face { font-family: Depot; src: url(it.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+:root { --type: Depot, 'Courier New', monospace, serif; }

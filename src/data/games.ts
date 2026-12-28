@@ -358,7 +358,10 @@ export const games: Game[] = [
     supportEmail: "depotfive.sandbox@outlook.com",
     // Static pages copied from the Depot Five repo's site/ folder (its site/README.md); never edit them here.
     // The old address /depotfive-site/ (its own repo) redirects to these pages and must stay published.
-    staticSite: ["", "privacy", "terms", "support", "tr", "tr/privacy", "tr/terms", "tr/support"],
+    staticSite: [
+      "", "privacy", "terms", "support", "tr", "tr/privacy", "tr/terms", "tr/support",
+      "de", "fr", "es", "es-419", "it", "pt-BR", "pl", "ru", "uk", "ar", "ja", "ko", "zh-Hans", "zh-Hant", "id", "vi", "th",
+    ],
     legal: {
       privacy: "/depotfive/privacy/",
       terms: "/depotfive/terms/",
