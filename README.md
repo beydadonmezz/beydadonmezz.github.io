@@ -112,6 +112,12 @@ the near-black background.
 - The QR code is rendered at build time (dev dependency `qrcode`) and encodes `https://beydadonmezz.github.io/lingrid?s=qr`.
 - The Turkish copy lives in `LingridLanding.tsx`; the English copy comes from the `lingrid` entry in `src/data/games.ts`.
 
+## Snugdoku ad link
+
+`https://beydadonmezz.github.io/snugdoku/?s=<source>` (sources as for LINGRID: ig, fb, tt, bio, ig-ad, fb-ad, tt-ad, qr) sends iPhone and iPad to
+the App Store and Android to Google Play; the Snugdoku page stays behind the store. `src/lib/snugdoku-links.ts`, rendered only on `/snugdoku/`.
+Without a known `?s=` the page never redirects: the app and the store listings link to it as the game's website. Keep it that way.
+
 ## LINGRID legal pages (exception: hosted here, generated elsewhere)
 
 LINGRID's privacy policy, terms and support pages are served from this repo under `/lingrid/`:

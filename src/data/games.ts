@@ -231,6 +231,7 @@ export const games: Game[] = [
     ],
     theme: { accent: "#fdb449", accentOnLight: "#9a5c00", secondary: "#7fd8c4" },
     appStoreUrl: "https://apps.apple.com/app/snugdoku/id6823904798",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.beyda.snugpath",
     platforms: "For iPhone, iPad and Android",
     supportEmail: "snugdoku.sandbox@outlook.com",
     legal: {

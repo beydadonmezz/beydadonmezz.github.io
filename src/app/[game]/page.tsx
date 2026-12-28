@@ -10,6 +10,7 @@ import { games } from "@/data/games";
 import { profile } from "@/data/profile";
 import { generatedGameParams, getGame, isExternal } from "@/lib/games";
 import { screenSrcSet } from "@/lib/images";
+import { snugdokuScript } from "@/lib/snugdoku-links";
 
 export const dynamicParams = false;
 
@@ -72,6 +73,8 @@ export default async function GamePage({ params }: { params: Promise<{ game: str
 
   return (
     <main id="main" tabIndex={-1}>
+      {/* Ad link: /snugdoku/?s=ig-ad opens the store, this page stays behind it (README "Snugdoku ad link"). */}
+      {game.slug === "snugdoku" && <script dangerouslySetInnerHTML={{ __html: snugdokuScript }} />}
       {/* Hero */}
       <section className="gutter relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-32">
         {/* Fixed offset, not a % of the section height, so the glow never shifts when the hero settles. */}
