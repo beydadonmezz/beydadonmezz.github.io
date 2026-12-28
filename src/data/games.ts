@@ -70,22 +70,23 @@ export const games: Game[] = [
     features: [
       {
         title: "From egg to adult",
-        body: "22 fish species that grow in real time, from fast growers ready in minutes to rare fish that take days.",
+        body: "47 fish species that grow in real time, from fast growers ready in minutes to rare fish that take days.",
       },
       { title: "Keep them happy", body: "Feed your fish on time and wipe the glass clean with the sponge." },
       {
         title: "Decorate your way",
-        body: "34 decorations and 22 plants, 9 water scenes and 10 kinds of sand. Edit Mode lets you move, rotate, flip and resize every piece.",
+        body: "58 decorations and 25 plants, 9 water scenes and 16 kinds of sand. Edit Mode lets you move, rotate, flip and resize every piece.",
       },
-      { title: "50 levels, up to 5 tanks", body: "Every level unlocks something new as your aquarium grows." },
-      { title: "Something every day", body: "Daily tasks, a reward chest, a free gift and a login calendar." },
+      { title: "120 levels, up to 5 tanks", body: "Every level unlocks something new as your aquarium grows." },
+      { title: "Something every day", body: "Daily tasks, a reward chest, a Daily Gift and a login calendar." },
       { title: "Friends", body: "Add friends by player ID, visit their tanks, like them and clean their glass." },
     ],
     icon: "/games/fishburg/icon-512.webp",
     iconLarge: "/games/fishburg/icon.png",
     screenshots: [],
     theme: { accent: "#ff9a3c", accentOnLight: "#a8460c", secondary: "#1e8fd8" },
-    appStoreUrl: null,
+    appStoreUrl: "https://apps.apple.com/app/id6816980065",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=app.fishburg.game",
     platforms: "For iPhone, iPad and Android",
     supportEmail: "fishburg.sandbox@outlook.com",
     // Static pages copied from the Fishburg repo's site/ folder (its site/README.md); never edit them here.
