@@ -30,7 +30,7 @@
 </header>
 <main id="main" class="wrap">
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Fishburg: Aquarium · Son güncelleme: <time datetime="2026-12-25">25 Aralık 2026</time></p>
+<p class="meta">Fishburg: Aquarium · Son güncelleme: <time datetime="2026-12-31">31 Aralık 2026</time></p>
 
 <div class="card summary">
   <h2>Kısaca</h2>
@@ -43,7 +43,7 @@
     <li>Satın almaları <strong>Apple</strong> (App Store) veya <strong>Google</strong> (Google Play), Game Center’ı Apple yürütür. Ödeme bilgilerinizi hiçbir zaman görmeyiz.</li>
     <li><strong>Fishburg’u değerlendir</strong>, <strong>Fishburg’u paylaş</strong> ve ara sıra çıkan değerlendirme isteği Apple’ın veya Google’ın kendi ekranlarını açar ve bize hiçbir şey göndermez.</li>
     <li>Oyun, basit oyun istatistikleri için <strong>PostHog</strong>’u (sunucuları AB’de) ve uygulama içi satın almaların kaydını tutmak için <strong>RevenueCat</strong>’i kullanır. <strong>AppsFlyer</strong>, oyuna hangi reklam kampanyasıyla geldiğinizi ölçer: iPhone ve iPad’de yalnızca takibe izin verirseniz, AEA’da, Birleşik Krallık’ta ve İsviçre’de yalnızca onay verirseniz. İkisini de <span class="path">Ayarlar → Hakkında → Oyun istatistiklerini paylaş</span> ile istediğiniz zaman kapatabilirsiniz (anahtar açık başlar). Bu hizmetler rastgele bir hesap kimliği alır; adınızı veya oyuncu kimliğinizi hiçbir zaman almaz (bkz. <a href="#measurement">5. bölüm</a>). 13 yaşından küçük oyuncular ve yaşını oyunun bilmediği oyuncular için PostHog ve AppsFlyer hiç başlatılmaz ve anahtar gösterilmez. Oyunun çökme raporlama aracı yoktur; gizlilik sorularına ne yanıt verirseniz verin, oyunun tamamını oynayabilirsiniz.</li>
-    <li><strong>Çocuklar da Fishburg oynayabilir.</strong> Oyun, oyuncunun yaşını bir kez öğrenir: Apple’ın veya Google Play’in paylaşabileceği yaş aralığıyla ya da doğum ayı ve yılını soran tarafsız bir soruyla. Doğum tarihi hiçbir zaman saklanmaz; yalnızca sonuç (13 yaşından küçük, 13-15 yaş veya 16 yaş ve üzeri) saklanır: cihazınızda ve, aynı korumalar tüm cihazlarınızda geçerli olsun diye, oyununuzun yedek kopyasıyla birlikte. 13 yaşından küçükse ya da yanıt yoksa oyun <strong>çocuk modunda</strong> çalışır: oyun istatistikleri yok, yükleme ölçümü yok, takip yok ve yalnızca çocuklara uygun reklamlar (bkz. <a href="#children">11. bölüm</a>).</li>
+    <li><strong>Çocuklar da Fishburg oynayabilir.</strong> Oyun, oyuncunun yaşını bir kez öğrenir: Apple’ın veya Google Play’in paylaşabileceği yaş aralığıyla ya da doğum ayı ve yılını soran tarafsız bir soruyla. Doğum tarihi hiçbir zaman saklanmaz; yalnızca sonuç (13 yaşından küçük, 13-15 yaş veya 16 yaş ve üzeri) saklanır: cihazınızda ve, aynı korumalar tüm cihazlarınızda geçerli olsun diye, oyununuzun yedek kopyasıyla birlikte. 13 yaşından küçükse ya da yanıt yoksa oyun <strong>çocuk modunda</strong> çalışır: oyun istatistikleri yok, yükleme ölçümü yok, takip yok ve yalnızca çocuklara uygun reklamlar (bkz. <a href="#children">11. bölüm</a>). Yalnızca kim olduğunuzu bildirmeyen <a href="#open-count">günlük açılış sayısı</a> her oyuncu için çalışır.</li>
   </ul>
 </div>
 
@@ -250,6 +250,9 @@
   <li><strong>RevenueCat</strong> için bir anahtar yoktur; çünkü yalnızca kendi satın almalarınızın kaydını tutar.</li>
 </ul>
 
+<h3 id="open-count">Günlük açılış sayısı</h3>
+<p>iPhone ve iPad’de 1.0.5, Android’de 1.0.9 sürümünden itibaren telefonunuz veya tabletiniz günde bir kez sunucumuza yalnızca oyunun açıldığını, iPhone veya iPad mi yoksa Android mi olduğunu, sürümünü ve ilk açılıştan bu yana geçen günü bildirir; kim olduğunuz gönderilmez. Bu sayım istatistik seçiminize bağlı değildir ve çocuk modunda da çalışır.</p>
+
 <h3 id="measurement-retention">Ne kadar süre saklanır?</h3>
 <ul>
   <li><strong>PostHog</strong> olayları en geç bir yıl sonra siler (kullandığımız planın saklama süresi). Hesap kimliğinize bağlı profil, biz silene kadar kalır.</li>
@@ -326,7 +329,7 @@
 <p>13 yaşından küçük oyuncular ve yaşını oyunun bilmediği oyuncular <strong>çocuk modunda</strong> oynar:</p>
 <ul>
   <li id="children-friends"><strong>Arkadaşlar ve görünen ad herkeste olduğu gibi çalışır.</strong> Çocuklar Arkadaşlar’ı herkes gibi kullanabilir (oyuncu kimliğiyle arkadaş eklemek, bir arkadaşın akvaryumlarına bakmak, beğenmek, cam temizlemek, şikâyet etmek ve engellemek); arkadaşlarla ilgili bildirimler de aynı şekilde çalışır. Aynı “Adını seç” ekranını görürler (bkz. <a href="#display-name">Görünen adınız</a>): sunucumuzun ürettiği adı (bir balık adı ve dört rakam, örneğin “Koi 4821”) tutabilir ya da bir kez kendi adlarını yazabilirler; yazılan ad aynı uygunsuz sözcük filtresinden geçer ve ekran gerçek adlarını ve soyadlarını kullanmamalarını söyler. Herkeste olduğu gibi ad sonradan oyunda değiştirilemez; bir ebeveyn, adın üretilmiş bir adla değiştirilmesi için (örneğin çocuk gerçek adını yazdıysa) bize e-posta gönderebilir ya da hesabı silebilir. Bir çocuk Arkadaşlar’ı ilk kez açtığında oyun kısa bir “Güvenli oyna” mesajı gösterir: yalnızca tanıdığın kişileri arkadaş ekle, gerçek adını, nerede yaşadığını veya okulunu asla paylaşma, seni rahatsız edeni engelle ve şikâyet et, bir büyüğüne söyle. Sohbet ve mesaj yoktur: görünen ad dışında bir çocuk, diğer oyuncuların gördüğü hiçbir şey yazamaz.</li>
-  <li><strong>Oyun istatistikleri ve yükleme ölçümü yok.</strong> PostHog ve AppsFlyer hiç başlatılmaz; Oyun istatistiklerini paylaş anahtarı gösterilmez.</li>
+  <li><strong>Oyun istatistikleri ve yükleme ölçümü yok.</strong> PostHog ve AppsFlyer hiç başlatılmaz; Oyun istatistiklerini paylaş anahtarı gösterilmez. Yalnızca <a href="#open-count">günlük açılış sayısı</a> çalışır; oyuncunun kim olduğunu bildirmez.</li>
   <li><strong>Takip ve onay pencereleri yok.</strong> Oyun Google’ın onay formunu, takiple ilgili açıklamayı ve Apple’ın takip penceresini göstermez; reklam kimliğini hiçbir zaman istemez.</li>
   <li><strong>Yalnızca çocuklara uygun, kişiselleştirilmemiş reklamlar</strong> (bkz. <a href="#children-ads">Çocuklar için reklamlar</a>).</li>
   <li>Oyunda sosyal medya hesaplarımıza giden <strong>“Bizi takip edin” bağlantıları yok</strong>.</li>
@@ -348,7 +351,7 @@
 <p>Bu verileri yalnızca oyunu sunmak ve oyunun iç işleyişi için (oyunun ve satın almaların çalışması, güvenlik, dolandırıcılığın önlenmesi ve bağlama dayalı reklamların gösterilmesi) kullanırız; hiçbir zaman davranışa dayalı reklam, profil oluşturma veya bir çocukla iletişime geçmek için kullanmayız.</p>
 
 <h3 id="parents">Ebeveynler ve veliler</h3>
-<p>COPPA’nın izin verdiği şekilde, 13 yaşından küçük çocuklardan oyunun iç işleyişini desteklemek için gerekenden fazla kişisel bilgiyi bilerek toplamayız: çocuk modunda oyun istatistikleri, yükleme ölçümü ve takip yoktur; Arkadaşlar’da çocuğun sabit oyun eylemleri vardır ve önce bir “Güvenli oyna” mesajı görür; çocuğun girebildiği tek metin, gerçek adını ve soyadını kullanmaması hatırlatılarak bir kez seçilen görünen addır ve bu adın kişisel bilgi içerdiğini öğrenirsek onu üretilmiş bir adla değiştiririz. GDPR ve KVKK açısından da bir çocuğun kendi onayına dayanmayız: onay gerektiren her şey (kişiselleştirilmiş reklamlar, oyun istatistikleri ve yükleme ölçümü) çocuk modunda kapalıdır. Arkadaşlar’da sohbet, mesaj veya fotoğraf yoktur: oyuncuların birbirinden görebildiği tek metin, uygunsuz sözcüklere karşı filtreden geçen ve bir kez seçildikten sonra oyuncu tarafından değiştirilemeyen görünen addır.</p>
+<p>COPPA’nın izin verdiği şekilde, 13 yaşından küçük çocuklardan oyunun iç işleyişini desteklemek için gerekenden fazla kişisel bilgiyi bilerek toplamayız: çocuk modunda (oyuncunun kim olduğunu bildirmeyen <a href="#open-count">günlük açılış sayısı</a> dışında) oyun istatistikleri, yükleme ölçümü ve takip yoktur; Arkadaşlar’da çocuğun sabit oyun eylemleri vardır ve önce bir “Güvenli oyna” mesajı görür; çocuğun girebildiği tek metin, gerçek adını ve soyadını kullanmaması hatırlatılarak bir kez seçilen görünen addır ve bu adın kişisel bilgi içerdiğini öğrenirsek onu üretilmiş bir adla değiştiririz. GDPR ve KVKK açısından da bir çocuğun kendi onayına dayanmayız: onay gerektiren her şey (kişiselleştirilmiş reklamlar, oyun istatistikleri ve yükleme ölçümü) çocuk modunda kapalıdır. Arkadaşlar’da sohbet, mesaj veya fotoğraf yoktur: oyuncuların birbirinden görebildiği tek metin, uygunsuz sözcüklere karşı filtreden geçen ve bir kez seçildikten sonra oyuncu tarafından değiştirilemeyen görünen addır.</p>
 <p>Ebeveyn veya veliyseniz:</p>
 <ul>
   <li>çocuğunuzun hesabını ve oyunun yedek kopyasını oyunda <span class="path">Ayarlar → Hakkında → Sosyal hesabı sil</span> ile ya da <a href="../../tr/delete-account/">Hesabınızı silme</a> sayfasında anlatıldığı gibi silebilirsiniz;</li>
@@ -382,6 +385,7 @@
       <tr><td>Kişiselleştirilmiş reklamlar</td><td>Açık rızanız (m. 5/1); istediğiniz zaman geri çekebilirsiniz</td><td>Onayınız (onay formu ve iPhone ile iPad’de takip penceresindeki “İzin Ver”); istediğiniz zaman geri çekebilirsiniz</td></tr>
       <tr><td>Kişiselleştirilmemiş veya sınırlı reklamlar, reklam ölçümü ve dolandırıcılığın önlenmesi</td><td>m. 5/2-f</td><td>Ücretsiz bir oyunu finanse etmeye yönelik meşru menfaatimiz</td></tr>
       <tr><td>Oyun istatistikleri (PostHog)</td><td>Oyunun nasıl oynandığını anlamaya ve oyunu geliştirmeye yönelik meşru menfaatimiz (m. 5/2-f); Oyun istatistiklerini paylaş anahtarını kapatarak istediğiniz zaman itiraz edebilirsiniz</td><td>AEA’da ve Birleşik Krallık’ta onay formundaki onayınız (istediğiniz zaman geri çekebilirsiniz); başka yerlerde oyunun nasıl oynandığını anlamaya ve oyunu geliştirmeye yönelik meşru menfaatimiz (Oyun istatistiklerini paylaş anahtarıyla istediğiniz zaman itiraz edebilirsiniz)</td></tr>
+      <tr><td>Günlük açılış sayısı</td><td>m. 5/2-f</td><td>Oyunun kaç telefonda kullanıldığını bilmeye yönelik meşru menfaatimiz</td></tr>
       <tr><td>Satın alma kayıtları (RevenueCat)</td><td>m. 5/2-f</td><td>Satın almaların ve iadelerin güvenilir bir kaydını tutmaya yönelik meşru menfaatimiz</td></tr>
       <tr><td>Yükleme ölçümü (AppsFlyer)</td><td>iPhone ve iPad’de açık rızanız (takip penceresinde “İzin Ver”, m. 5/1); Android’de reklam kampanyalarımızı ölçmeye yönelik meşru menfaatimiz (m. 5/2-f). İkisinde de Oyun istatistiklerini paylaş anahtarını kapatarak istediğiniz zaman itiraz edebilirsiniz</td><td>Onayınız (onay formu ve iPhone ile iPad’de takip penceresindeki “İzin Ver”); istediğiniz zaman geri çekebilirsiniz</td></tr>
       <tr><td>Yaş kontrolü ve çocuk modu (yaş grubu cihazınızda ve oyununuzun yedek kopyasıyla birlikte tutulur, doğum tarihi asla)</td><td>m. 5/2-ç ve m. 5/2-f</td><td>Çocukları korumaya yönelik yasal yükümlülüklerimiz (örneğin GDPR m. 8) ve her oyuncuya yaşına uygun bir oyun sunmaya yönelik meşru menfaatimiz</td></tr>
@@ -440,7 +444,7 @@
         <li><a href="https://x.com/codiontech" aria-label="X" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a></li>
       </ul>
     </nav>
-    <p class="footer-meta"><a class="lang" href="../../privacy/" hreflang="en" lang="en">English</a> · Son güncelleme: <time datetime="2026-12-25">25 Aralık 2026</time></p>
+    <p class="footer-meta"><a class="lang" href="../../privacy/" hreflang="en" lang="en">English</a> · Son güncelleme: <time datetime="2026-12-31">31 Aralık 2026</time></p>
     <p>© 2026 BEYDANUR DONMEZ · <a href="mailto:fishburg.sandbox@outlook.com">fishburg.sandbox@outlook.com</a></p>
   </div>
 </footer>

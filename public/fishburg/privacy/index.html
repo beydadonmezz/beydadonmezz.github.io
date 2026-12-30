@@ -30,7 +30,7 @@
 </header>
 <main id="main" class="wrap">
 <h1>Privacy Policy</h1>
-<p class="meta">Fishburg: Aquarium · Last updated: <time datetime="2026-12-25">25 December 2026</time></p>
+<p class="meta">Fishburg: Aquarium · Last updated: <time datetime="2026-12-31">31 December 2026</time></p>
 
 <div class="card summary">
   <h2>The short version</h2>
@@ -43,7 +43,7 @@
     <li>Purchases are handled by <strong>Apple</strong> (App Store) or <strong>Google</strong> (Google Play), and Game Center by Apple. We never see your payment details.</li>
     <li><strong>Rate Fishburg</strong>, <strong>Share Fishburg</strong> and the occasional rating request open Apple's or Google's own screens and send nothing to us.</li>
     <li>The game uses <strong>PostHog</strong> (servers in the EU) for simple game statistics and <strong>RevenueCat</strong> to keep a record of in-app purchases. <strong>AppsFlyer</strong> measures which ad campaign brought you to the game: on iPhone and iPad only if you allow tracking, and in the EEA, the UK and Switzerland only with your consent. You can switch both off at any time with <span class="path">Settings → About → Share game statistics</span> (it starts on). They get a random account ID, never your name or player ID (see <a href="#measurement">section 5</a>). For players under 13, and players whose age the game does not know, PostHog and AppsFlyer are never started and the switch is hidden. The game has no crash-reporting tool, and it works fully whatever you choose in any privacy prompt.</li>
-    <li><strong>Children can play Fishburg.</strong> The game checks the player's age once: with the age range that Apple or Google Play may share, or with a neutral question about the month and year of birth. Only the result (under 13, 13 to 15, or 16 and older) is kept, never the birth date: on your device and, so that the same protections apply on all your devices, with the backup copy of your game. Under 13, or no answer, means <strong>child mode</strong>: no game statistics, no install measurement, no tracking and only child-safe ads (see <a href="#children">section 11</a>).</li>
+    <li><strong>Children can play Fishburg.</strong> The game checks the player's age once: with the age range that Apple or Google Play may share, or with a neutral question about the month and year of birth. Only the result (under 13, 13 to 15, or 16 and older) is kept, never the birth date: on your device and, so that the same protections apply on all your devices, with the backup copy of your game. Under 13, or no answer, means <strong>child mode</strong>: no game statistics, no install measurement, no tracking and only child-safe ads (see <a href="#children">section 11</a>). Only the <a href="#open-count">daily open count</a>, which does not say who you are, runs for every player.</li>
   </ul>
 </div>
 
@@ -250,6 +250,9 @@
   <li><strong>RevenueCat</strong> has no switch, because it only keeps the record of your own purchases.</li>
 </ul>
 
+<h3 id="open-count">Daily open count</h3>
+<p>From version 1.0.5 on iPhone and iPad and version 1.0.9 on Android, your phone or tablet tells our server once a day only that the game was opened, whether it is an iPhone or iPad or an Android device, the version and the number of days since the first open; who you are is not sent. This count does not depend on your statistics choice and also runs in child mode.</p>
+
 <h3 id="measurement-retention">How long it is kept</h3>
 <ul>
   <li><strong>PostHog</strong> deletes events after one year at the latest (the retention of the plan we use). The profile under your account ID stays until we delete it.</li>
@@ -326,7 +329,7 @@
 <p>Players under 13, and players whose age the game does not know, play in <strong>child mode</strong>:</p>
 <ul>
   <li id="children-friends"><strong>Friends and the display name work as for everyone.</strong> Children can use Friends like everyone else (add a friend by player ID, look at a friend's tanks, like, clean the glass, report and block), and notifications about friends work the same. They see the same "Choose your name" screen (see <a href="#display-name">Your display name</a>): they can keep the name our server generated (a fish name and four digits, for example "Koi 4821") or type their own once, which passes the same filter for offensive words, and the screen tells them not to use their real full name. As for everyone, the name cannot be changed in the game afterwards; a parent can email us to have it replaced with a generated name (for example if a child typed a real name) or delete the account. The first time a child opens Friends, the game shows a short "Play safe" message: only add friends you know, never share your real name, where you live or your school, block and report anyone who bothers you, and tell a grown-up. There is no chat and there are no messages: apart from the display name, a child cannot type anything that other players see.</li>
-  <li><strong>No game statistics and no install measurement.</strong> PostHog and AppsFlyer are never started, and the Share game statistics switch is hidden.</li>
+  <li><strong>No game statistics and no install measurement.</strong> PostHog and AppsFlyer are never started, and the Share game statistics switch is hidden. Only the <a href="#open-count">daily open count</a> runs; it does not say who the player is.</li>
   <li><strong>No tracking and no consent prompts.</strong> The game shows no Google consent form, no explanation about tracking and no Apple tracking prompt, and it never asks for the advertising identifier.</li>
   <li><strong>Only child-safe, non-personalised ads</strong> (see <a href="#children-ads">Ads for children</a>).</li>
   <li><strong>No "Follow us" links</strong> to our social media accounts in the game.</li>
@@ -348,7 +351,7 @@
 <p>We use this data only to provide the game and for its internal operations (keeping the game and its purchases working, security, preventing fraud and showing contextual ads), never for behavioural advertising, profiling or contacting a child.</p>
 
 <h3 id="parents">Parents and guardians</h3>
-<p>We do not knowingly collect personal information from children under 13 beyond what is needed to support the internal operations of the game, as COPPA allows: in child mode there are no game statistics, no install measurement and no tracking, and in Friends a child has fixed game actions and sees a "Play safe" message first; the only text a child can enter is the display name, chosen once, with a reminder not to use the real full name, and if we learn that it contains personal information we replace it with a generated name. Under the GDPR and the KVKK, too, we do not rely on a child's own consent: everything that needs consent (personalised ads, game statistics and install measurement) is off in child mode. Friends has no chat, no messages and no photos: the only text players can see from each other is a display name, which passes a filter for offensive words and cannot be changed by the player once chosen.</p>
+<p>We do not knowingly collect personal information from children under 13 beyond what is needed to support the internal operations of the game, as COPPA allows: in child mode there are no game statistics (apart from the <a href="#open-count">daily open count</a>, which does not say who the player is), no install measurement and no tracking, and in Friends a child has fixed game actions and sees a "Play safe" message first; the only text a child can enter is the display name, chosen once, with a reminder not to use the real full name, and if we learn that it contains personal information we replace it with a generated name. Under the GDPR and the KVKK, too, we do not rely on a child's own consent: everything that needs consent (personalised ads, game statistics and install measurement) is off in child mode. Friends has no chat, no messages and no photos: the only text players can see from each other is a display name, which passes a filter for offensive words and cannot be changed by the player once chosen.</p>
 <p>If you are a parent or guardian, you can:</p>
 <ul>
   <li>delete your child's account and the backup copy of the game in the game, with <span class="path">Settings → About → Delete social account</span>, or as described on <a href="../delete-account/">Delete your account</a>;</li>
@@ -382,6 +385,7 @@
       <tr><td>Personalised ads</td><td>Your consent (the consent form and, on iPhone and iPad, "Allow" in the tracking prompt), which you can withdraw at any time</td><td>Your explicit consent (Article 5(1)), which you can withdraw at any time</td></tr>
       <tr><td>Non-personalised or limited ads, ad measurement and fraud prevention</td><td>Our legitimate interest in funding a free game</td><td>Article 5(2)(f)</td></tr>
       <tr><td>Game statistics (PostHog)</td><td>In the EEA and the UK, your consent in the consent form, which you can withdraw at any time; elsewhere, our legitimate interest in understanding how the game is played and improving it, to which you can object at any time with the Share game statistics switch</td><td>Our legitimate interest in understanding how the game is played and improving it (Article 5(2)(f)); you can object at any time by switching off Share game statistics</td></tr>
+      <tr><td>Daily open count</td><td>Our legitimate interest in knowing on how many phones the game is used</td><td>Article 5(2)(f)</td></tr>
       <tr><td>Purchase records (RevenueCat)</td><td>Our legitimate interest in a reliable record of purchases and refunds</td><td>Article 5(2)(f)</td></tr>
       <tr><td>Install measurement (AppsFlyer)</td><td>Your consent (the consent form and, on iPhone and iPad, "Allow" in the tracking prompt), which you can withdraw at any time</td><td>On iPhone and iPad, your explicit consent ("Allow" in the tracking prompt, Article 5(1)); on Android, our legitimate interest in measuring our ad campaigns (Article 5(2)(f)). On both you can object at any time by switching off Share game statistics</td></tr>
       <tr><td>The age check and child mode (the age group is kept on your device and with the backup copy of your game, never the birth date)</td><td>Our legal obligations to protect children (for example GDPR Article 8 and the children's rules of the stores' home countries), and our legitimate interest in giving every player an age-appropriate game</td><td>Article 5(2)(ç) and Article 5(2)(f)</td></tr>
@@ -439,7 +443,7 @@
         <li><a href="https://x.com/codiontech" aria-label="X" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a></li>
       </ul>
     </nav>
-    <p class="footer-meta"><a class="lang" href="../tr/privacy/" hreflang="tr" lang="tr">Türkçe</a> · Last updated: <time datetime="2026-12-25">25 December 2026</time></p>
+    <p class="footer-meta"><a class="lang" href="../tr/privacy/" hreflang="tr" lang="tr">Türkçe</a> · Last updated: <time datetime="2026-12-31">31 December 2026</time></p>
     <p>© 2026 BEYDANUR DONMEZ · <a href="mailto:fishburg.sandbox@outlook.com">fishburg.sandbox@outlook.com</a></p>
   </div>
 </footer>
