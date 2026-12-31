@@ -26,7 +26,7 @@ nav a{margin-right:1rem}
 <body><div class="wrap">
 <a class="mark" href="support"><span>L</span><span>p</span><b>Lettipop</b></a>
 <h1>Privacy Policy</h1>
-<p class="stamp">Last updated 13 December 2026</p>
+<p class="stamp">Last updated 31 December 2026</p>
 <p class="lede">Lettipop is a picture and letter-wheel game for learning words in other languages. It needs no account,
 never asks for your name, e-mail or phone number, and has no chat or free-text input. Your progress stays on your device.
 This page explains the little that leaves your device, who receives it and why.</p>
@@ -42,6 +42,7 @@ personal data described here. Questions about this policy or your data: <a href=
 <li>Your answer to "Join the leaderboard" (section 3), your daily reminder setting and time (section 8), and when the
 store's review dialog was last offered.</li>
 <li>A random leaderboard key, only if you joined (section 3).</li>
+<li>A random installation number for updates (section 5).</li>
 </ul>
 <p>These are not uploaded except as described below. Deleting the app deletes them. Settings › "Delete my progress"
 removes the progress of a language.</p>
@@ -63,8 +64,12 @@ after each finished level. The server stores:</p>
 <ul>
 <li>a random key created on your device (the server keeps only a hash of it);</li>
 <li>a generated name such as "Player#12345";</li>
-<li>your score for each language you learn.</li>
+<li>your score for each language you learn;</li>
+<li>for the weekly league: your total score in all games for each language, and your points, group and league of a week.</li>
 </ul>
+<p><strong>Weekly league:</strong> players who joined are put into groups of up to 30 each week. Your name and your points of
+the week are visible to your group. The first places win coins of the game, which have no cash value. A week's group and points
+are deleted after about five weeks. The league is run by us; Apple and Google are not sponsors and are not involved.</p>
 <p>Your name and scores are visible to other players. No device id, advertising id, location or IP address is stored.
 To protect the server from abuse, it counts requests per connection for a few minutes in memory, using a salted hash of
 the IP address that is never written to disk.</p>
@@ -94,6 +99,27 @@ purchases (the product only). On iPhone it uses the app's own identifier for thi
 Play's install referrer. It never receives your advertising id (IDFA or Android advertising id), Android ID, name,
 e-mail or location. Turning off "Leaderboard and statistics" stops it. See
 <a href="https://www.appsflyer.com/legal/services-privacy-policy/">AppsFlyer's privacy policy</a>.</p>
+
+<h3 id="errors">Error reports with Sentry (only if you join)</h3>
+<p>If something in the game breaks, and only after you chose "Join", the game sends an error report to Sentry (servers in
+Germany): the kind of error, the place in our code, the name of the screen, the app version, the device model and the
+system version. It never contains your name, a player or device id, your location or what you typed, and IP addresses are
+not stored. Nothing is sent if the store tells the game that you are a child. We use the reports only to fix errors; they
+are deleted after 90 days at the latest. Turning off "Leaderboard and statistics" stops them. See
+<a href="https://sentry.io/privacy/">Sentry's privacy policy</a>.</p>
+
+<h3 id="opens">Daily open count (everyone)</h3>
+<p>From version 1.0.0 your phone tells our server once a day only that the game was opened, whether it is an
+iPhone or an Android phone, the version and the number of days since the first open; who you are is not sent. This count
+does not depend on your statistics choice.</p>
+
+<h3 id="updates">Small fixes without a store update (everyone)</h3>
+<p>When the game starts, it asks the update service of Expo (650 Industries, Inc., United States) whether there is a fix for
+your version and downloads it. The request carries iPhone or Android, the version of the game, the update it is running
+and a random number made when the game was installed, so that Expo can deliver the right files and count installations; if
+an update did not start, also the technical error. The number is not linked to your name, your leaderboard entry or an
+advertising id, and deleting the app deletes it from your device. As with any connection, Expo sees your IP address. See
+<a href="https://expo.dev/privacy">Expo's privacy policy</a>.</p>
 
 <h2>6. Advertising</h2>
 <p>The free version shows ads between some levels and optional reward videos. Ads are served by Google AdMob, which
