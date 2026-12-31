@@ -76,13 +76,14 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
       description: "How Sandbots: Sand Digging Game handles your data: no sign-up, no ads, no tracking.",
       doc: {
         title: "Privacy Policy",
-        updated: "28 December 2026",
+        updated: "31 December 2026",
         intro: <>{"This policy covers Sandbots: Sand Digging Game for iPhone and iPad (App Store) and for Android (Google Play), and this website."}</>,
         summary: {
           heading: "The short version",
           items: [
             <>{"No sign-up: we never ask for your name, email address or a password."}</>,
-            <>{"No ads and no tracking across other apps. Players 13 or older are asked once whether the game may count how it is played; without a yes it does not. Children are never counted."}</>,
+            <>{"No ads and no tracking across other apps. Players 13 or older are asked once whether the game may count how it is played; without a yes it does not. Children never get these statistics."}</>,
+            <>{"Once a day the game only tells our server that it was opened, without saying who you are."}</>,
             <>{"Your game is saved on your device. With Game Center or Google Play Games, a copy is kept in your Apple or Google account so you can continue on another device. We cannot read it."}</>,
             <>{"Purchases are made with Apple or Google. RevenueCat keeps a record of them for us under a random ID, so they can be restored."}</>,
             <>{"Playing with friends is optional. While you play together, our own server passes the game between your devices. There are no names and no chat."}</>,
@@ -138,9 +139,10 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
             heading: "Statistics, install source and crash reports",
             id: "statistics",
             body: [
-              <>{"None of this ever runs in child mode or before the age question is answered."}</>,
+              <>{"Apart from the daily open count and the small corrections below, none of this ever runs in child mode or before the age question is answered."}</>,
               <><span className="font-medium text-fg">{"Only if you say yes"}</span>{" (the game asks once; change it any time in Settings → Game statistics): "}<span className="font-medium text-fg">{"PostHog"}</span>{" (EU servers) receives which goals, robots, tools and finds you reach, how long and how smoothly the game runs, language, game version and phone type (iPhone/iPad or Android), under a random ID made for this. No name, no profile, no place. "}<span className="font-medium text-fg">{"AppsFlyer"}</span>{" (AppsFlyer Ltd., Israel) tells us which link or advert the game was installed from, and gets a few milestones; it receives its own install ID, on Apple devices the ID Apple gives our apps, the device model, system version, and IP address, from which it works out a rough area (never an exact place). If you say yes, these two also learn of your purchases under those IDs (the game tells PostHog, RevenueCat tells AppsFlyer). If you later say no, sending stops and our random ID is deleted from the device."}</>,
               <><span className="font-medium text-fg">{"Sentry"}</span>{" (EU servers) receives a report when the game crashes or fails: the error, where in the code it happened, device model, system and game version. No name, no picture of the screen. The IP address is used for the connection and not kept."}</>,
+              <><span className="font-medium text-fg">{"Daily open count."}</span>{" From version 1.0.0 your phone tells our server once a day only that the game was opened, whether it is an iPhone or an Android phone, the version and the number of days since the first open; who you are is not sent. This count does not depend on your statistics choice or on child mode. Your phone remembers only the first and the last counted day. As with any internet connection our server (section 5) sees your IP address; the count does not keep it."}</>,
               <><span className="font-medium text-fg">{"Small corrections."}</span>{" When it starts, the game looks on this website for a small file with corrected texts and numbers. This is a plain download for everyone; it sends nothing about you (GitHub, which hosts the site, sees the IP address, see \"This website\")."}</>,
             ],
           },
@@ -155,21 +157,21 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
             heading: "8. Children",
             id: "children",
             body: [
-              <>{"Sandbots is made for everyone, children included. Once, the game asks for a year of birth; you can skip it. The answer only decides whether child mode is on: for players younger than the digital age of consent in their country (13 to 16), or without an answer. The device keeps that one setting, not the year, and it is not sent anywhere. In child mode buying a pack and opening \"Play with friends\" first need a grown-up check, there is no Game Center or Google Play Games sign-in, and the game never asks for a rating. We do not knowingly collect personal information from children. Statistics, install source and crash reports are never on for children. Data leaves the device only for the store connection to RevenueCat (section 4), while playing with friends (section 5) and for the plain download of corrections (section 6)."}</>,
+              <>{"Sandbots is made for everyone, children included. Once, the game asks for a year of birth; you can skip it. The answer only decides whether child mode is on: for players younger than the digital age of consent in their country (13 to 16), or without an answer. The device keeps that one setting, not the year, and it is not sent anywhere. In child mode buying a pack and opening \"Play with friends\" first need a grown-up check, there is no Game Center or Google Play Games sign-in, and the game never asks for a rating. We do not knowingly collect personal information from children. Statistics, install source and crash reports are never on for children. Data leaves the device only for the store connection to RevenueCat (section 4), while playing with friends (section 5) and for the daily open count and the plain download of corrections (section 6)."}</>,
             ],
           },
           {
             heading: "9. Keeping and deleting data",
             id: "keeping",
             body: [
-              <>{"Device data stays until you delete the app. The cloud copy stays in your Game Center or Google Play Games account until you delete it there. RevenueCat keeps purchase records as long as needed to restore purchases and for our legal (tax and accounting) duties. Statistics are kept for up to one year, crash reports for up to 90 days. Games with friends are not kept on our server. See "}<a href="/sandbots/delete-data/" className="legal-link">{"Delete your data"}</a>{"."}</>,
+              <>{"Device data stays until you delete the app. The cloud copy stays in your Game Center or Google Play Games account until you delete it there. RevenueCat keeps purchase records as long as needed to restore purchases and for our legal (tax and accounting) duties. Statistics are kept for up to one year, crash reports for up to 90 days. Games with friends are not kept on our server. The daily open count is kept only as totals, with nothing about a single phone. See "}<a href="/sandbots/delete-data/" className="legal-link">{"Delete your data"}</a>{"."}</>,
             ],
           },
           {
             heading: "10. Legal bases",
             id: "bases",
             body: [
-              <>{"We process purchase records to provide what you bought (contract) and to meet legal duties; game messages between friends are passed on because you asked to play together (contract), and security logs are kept to protect the server (legitimate interest); the cloud copy is kept because you chose to sign in to Game Center or Google Play Games. Statistics and the install source rest on your consent, which you can withdraw in Settings; crash reports on our legitimate interest in a game that works."}</>,
+              <>{"We process purchase records to provide what you bought (contract) and to meet legal duties; game messages between friends are passed on because you asked to play together (contract), and security logs are kept to protect the server (legitimate interest); the cloud copy is kept because you chose to sign in to Game Center or Google Play Games. Statistics and the install source rest on your consent, which you can withdraw in Settings; crash reports on our legitimate interest in a game that works; the daily open count on our legitimate interest in knowing on how many phones the game is used."}</>,
             ],
           },
           {
@@ -207,7 +209,7 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
       description: "Terms of Use for Sandbots: Sand Digging Game: the licence, in-app items and purchases.",
       doc: {
         title: "Terms of Use",
-        updated: "28 December 2026",
+        updated: "31 December 2026",
         summary: {
           heading: "The short version",
           items: [
@@ -295,7 +297,7 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
       description: "How to delete your Sandbots: Sand Digging Game data, with or without the app.",
       doc: {
         title: "Delete your Sandbots data",
-        updated: "28 December 2026",
+        updated: "31 December 2026",
         summary: {
           heading: "At a glance",
           items: [
@@ -405,13 +407,14 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
       description: "Sandbots: Kum Kazma Oyunu verilerini nasıl işler: üyelik yok, reklam yok, takip yok.",
       doc: {
         title: "Gizlilik Politikası",
-        updated: "28 Aralık 2026",
+        updated: "31 Aralık 2026",
         intro: <>{"Bu politika iPhone ve iPad (App Store) ile Android (Google Play) için Sandbots oyununu ve bu web sitesini kapsar."}</>,
         summary: {
           heading: "Kısaca",
           items: [
             <>{"Üyelik yok: adını, e-posta adresini ya da bir şifre asla sormayız."}</>,
-            <>{"Reklam ve başka uygulamalarda takip yok. 13 yaş ve üstü oyunculara, oyunun nasıl oynandığını sayabilir miyiz diye bir kez sorulur; evet denmezse sayılmaz. Çocuklar hiç sayılmaz."}</>,
+            <>{"Reklam ve başka uygulamalarda takip yok. 13 yaş ve üstü oyunculara, oyunun nasıl oynandığını sayabilir miyiz diye bir kez sorulur; evet denmezse sayılmaz. Bu istatistikler çocuklarda hiç açılmaz."}</>,
+            <>{"Oyun günde bir kez sunucumuza yalnızca açıldığını bildirir; kim olduğunu söylemez."}</>,
             <>{"Oyunun cihazına kaydedilir. Game Center ya da Google Play Games ile bir kopyası Apple veya Google hesabında tutulur; başka cihazda devam edebilirsin. Biz bu kopyayı okuyamayız."}</>,
             <>{"Satın almalar Apple ya da Google ile yapılır. RevenueCat, geri yüklenebilmeleri için bunların kaydını bizim adımıza rastgele bir kimlikle tutar."}</>,
             <>{"Arkadaşlarla oynamak isteğe bağlıdır. Birlikte oynarken oyunu cihazlarınız arasında kendi sunucumuz iletir. İsim ve sohbet yoktur."}</>,
@@ -467,9 +470,10 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
             heading: "İstatistik, indirme kaynağı ve çökme raporları",
             id: "statistics",
             body: [
-              <>{"Bunların hiçbiri çocuk modunda ya da yaş sorusu yanıtlanmadan çalışmaz."}</>,
+              <>{"Aşağıdaki günlük açılış sayısı ve küçük düzeltmeler dışında bunların hiçbiri çocuk modunda ya da yaş sorusu yanıtlanmadan çalışmaz."}</>,
               <><span className="font-medium text-fg">{"Yalnızca evet dersen"}</span>{" (oyun bir kez sorar; Ayarlar → Oyun istatistikleri'nden istediğin zaman değiştirebilirsin): "}<span className="font-medium text-fg">{"PostHog"}</span>{" (AB sunucuları) hangi hedeflere, robotlara, aletlere ve buluntulara ulaştığını, oyunun ne kadar süre ve ne kadar akıcı çalıştığını, dili, oyun sürümünü ve telefon türünü (iPhone/iPad ya da Android) bunun için oluşturulan rastgele bir kimlikle alır. Ad, profil ve konum yoktur. "}<span className="font-medium text-fg">{"AppsFlyer"}</span>{" (AppsFlyer Ltd., İsrail) oyunun hangi bağlantıdan ya da reklamdan indirildiğini söyler ve birkaç kilometre taşını alır; kendi kurulum kimliğini, Apple cihazlarında Apple'ın uygulamalarımıza verdiği kimliği, cihaz modelini, sistem sürümünü ve IP adresini alır; IP adresinden yalnızca yaklaşık bölgeyi çıkarır, tam konumu değil. Evet dersen satın almaların da bu kimliklerle bu ikisine bildirilir (PostHog'a oyun, AppsFlyer'a RevenueCat iletir). Sonradan hayır dersen gönderim durur ve rastgele kimliğimiz cihazdan silinir."}</>,
               <><span className="font-medium text-fg">{"Sentry"}</span>{" (AB sunucuları) oyun çöktüğünde ya da hata verdiğinde bir rapor alır: hata, kodun neresinde olduğu, cihaz modeli, sistem ve oyun sürümü. Ad ve ekran görüntüsü yoktur. IP adresi bağlantı için kullanılır, saklanmaz."}</>,
+              <><span className="font-medium text-fg">{"Günlük açılış sayısı."}</span>{" 1.0.0 sürümünden itibaren telefonun günde bir kez sunucumuza yalnızca oyunun açıldığını, iPhone mu Android mi olduğunu, sürümünü ve ilk açılıştan bu yana geçen günü bildirir; kim olduğun gönderilmez. Bu sayım istatistik seçimine ya da çocuk moduna bağlı değildir. Telefonun yalnızca ilk ve son sayılan günü hatırlar. Her internet bağlantısında olduğu gibi sunucumuz (5. bölüm) IP adresini görür; sayım onu saklamaz."}</>,
               <><span className="font-medium text-fg">{"Küçük düzeltmeler."}</span>{" Oyun açılırken bu web sitesinde düzeltilmiş metin ve sayılar içeren küçük bir dosya arar. Bu herkes için düz bir indirmedir ve senin hakkında bir şey göndermez (siteyi barındıran GitHub IP adresini görür, \"Bu web sitesi\" bölümüne bak)."}</>,
             ],
           },
@@ -484,21 +488,21 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
             heading: "8. Çocuklar",
             id: "children",
             body: [
-              <>{"Sandbots çocuklar dahil herkes için yapıldı. Oyun bir kez doğum yılı sorar; atlanabilir. Yanıt yalnızca çocuk modunun açık olup olmadığını belirler: ülkesindeki dijital rıza yaşından (13 ile 16 arası) küçük olanlarda ya da yanıt yoksa açıktır. Cihazda yılın kendisi değil yalnızca bu ayar tutulur ve hiçbir yere gönderilmez. Çocuk modunda paket almak ve \"Arkadaşlarla oyna\"yı açmak önce yetişkin kontrolü ister, Game Center ya da Google Play Games girişi yapılmaz ve oyun hiç puan istemez. Çocuklardan bilerek kişisel bilgi toplamayız. İstatistik, indirme kaynağı ve çökme raporları çocuklarda hiç açık değildir. Cihazdan yalnızca mağaza için RevenueCat bağlantısında (4. bölüm), arkadaşlarla oynarken (5. bölüm) ve düzeltmelerin düz indirilmesinde (6. bölüm) veri çıkar."}</>,
+              <>{"Sandbots çocuklar dahil herkes için yapıldı. Oyun bir kez doğum yılı sorar; atlanabilir. Yanıt yalnızca çocuk modunun açık olup olmadığını belirler: ülkesindeki dijital rıza yaşından (13 ile 16 arası) küçük olanlarda ya da yanıt yoksa açıktır. Cihazda yılın kendisi değil yalnızca bu ayar tutulur ve hiçbir yere gönderilmez. Çocuk modunda paket almak ve \"Arkadaşlarla oyna\"yı açmak önce yetişkin kontrolü ister, Game Center ya da Google Play Games girişi yapılmaz ve oyun hiç puan istemez. Çocuklardan bilerek kişisel bilgi toplamayız. İstatistik, indirme kaynağı ve çökme raporları çocuklarda hiç açık değildir. Cihazdan yalnızca mağaza için RevenueCat bağlantısında (4. bölüm), arkadaşlarla oynarken (5. bölüm) ve günlük açılış sayısı ile düzeltmelerin düz indirilmesinde (6. bölüm) veri çıkar."}</>,
             ],
           },
           {
             heading: "9. Saklama ve silme",
             id: "keeping",
             body: [
-              <>{"Cihazdaki veriler uygulamayı silene kadar kalır. Buluttaki kopya, oradan silene kadar Game Center ya da Google Play Games hesabında kalır. RevenueCat satın alma kayıtlarını, geri yükleme için ve yasal (vergi, muhasebe) yükümlülüklerimiz için gerektiği kadar tutar. İstatistikler en çok bir yıl, çökme raporları en çok 90 gün tutulur. Arkadaşlarla oynanan oyunlar sunucumuzda tutulmaz. "}<a href="/sandbots/tr/delete-data/" className="legal-link">{"Verilerini sil"}</a>{" sayfasına bak."}</>,
+              <>{"Cihazdaki veriler uygulamayı silene kadar kalır. Buluttaki kopya, oradan silene kadar Game Center ya da Google Play Games hesabında kalır. RevenueCat satın alma kayıtlarını, geri yükleme için ve yasal (vergi, muhasebe) yükümlülüklerimiz için gerektiği kadar tutar. İstatistikler en çok bir yıl, çökme raporları en çok 90 gün tutulur. Arkadaşlarla oynanan oyunlar sunucumuzda tutulmaz. Günlük açılış sayısı yalnızca toplam olarak tutulur, tek bir telefona ait bir bilgi içermez. "}<a href="/sandbots/tr/delete-data/" className="legal-link">{"Verilerini sil"}</a>{" sayfasına bak."}</>,
             ],
           },
           {
             heading: "10. Hukuki sebepler",
             id: "bases",
             body: [
-              <>{"Satın alma kayıtlarını, satın aldığını sana sağlamak (sözleşme) ve yasal yükümlülükler için işleriz; arkadaşlar arasındaki oyun mesajlarını birlikte oynamak istediğin için (sözleşme) iletir, güvenlik kayıtlarını sunucuyu korumak için (meşru menfaat) tutarız; buluttaki kopya, Game Center ya da Google Play Games'e girmeyi sen seçtiğin için tutulur. İstatistik ve indirme kaynağı, Ayarlar'dan geri alabileceğin açık rızana; çökme raporları oyunun düzgün çalışmasındaki meşru menfaatimize dayanır."}</>,
+              <>{"Satın alma kayıtlarını, satın aldığını sana sağlamak (sözleşme) ve yasal yükümlülükler için işleriz; arkadaşlar arasındaki oyun mesajlarını birlikte oynamak istediğin için (sözleşme) iletir, güvenlik kayıtlarını sunucuyu korumak için (meşru menfaat) tutarız; buluttaki kopya, Game Center ya da Google Play Games'e girmeyi sen seçtiğin için tutulur. İstatistik ve indirme kaynağı, Ayarlar'dan geri alabileceğin açık rızana; çökme raporları oyunun düzgün çalışmasındaki, günlük açılış sayısı ise oyunun kaç telefonda kullanıldığını bilmedeki meşru menfaatimize dayanır."}</>,
             ],
           },
           {
@@ -536,7 +540,7 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
       description: "Sandbots: Kum Kazma Oyunu kullanım koşulları: lisans, oyun içi öğeler ve satın almalar.",
       doc: {
         title: "Kullanım Koşulları",
-        updated: "28 Aralık 2026",
+        updated: "31 Aralık 2026",
         summary: {
           heading: "Kısaca",
           items: [
@@ -624,7 +628,7 @@ export const legal: Record<Lang, Record<LegalKey, { description: string; doc: Le
       description: "Sandbots: Kum Kazma Oyunu verilerini uygulamayla ya da uygulama olmadan nasıl silersin.",
       doc: {
         title: "Sandbots verilerini sil",
-        updated: "28 Aralık 2026",
+        updated: "31 Aralık 2026",
         summary: {
           heading: "Kısaca",
           items: [
